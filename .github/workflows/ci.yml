@@ -9,7 +9,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # 2. Клонування проєкту
       - name: Clone repository
         uses: actions/checkout@v4
 
